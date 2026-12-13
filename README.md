@@ -1,6 +1,6 @@
 # 🚀 Forge
 
-Forge is a modern AI-powered LinkedIn Personal Branding and Post Generation platform built specifically for deep technical minds: **engineers, researchers, creators, consultants, and student leaders**.
+Forge is a modern AI-powered LinkedIn Personal Branding and Post Generation platform built specifically for deep technical minds: **engineers, founders, researchers, creators, consultants, and student leaders**.
 
 Unlike typical marketing copiers, Forge eliminates the generic robotic AI tone ("AI slop") and focuses on:
 - 💡 **Authentic Professional Storytelling:** Sharing real behind-the-scenes engineering and architectural challenges.
